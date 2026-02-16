@@ -15,16 +15,6 @@
             <h2 class="text-3xl font-bold text-[#4b0014] mb-2">
                 Selamat! Assessment Selesai
             </h2>
-            <p class="text-[#4b0014]">
-                Berikut adalah hasil self-assessment Anda
-            </p>
-        </div>
-
-        <!-- Score Display -->
-        <div class="bg-gradient-to-r from-[#800020] to-[#4b0014] rounded-xl p-6 mb-8 text-white text-center">
-            <p class="text-sm uppercase tracking-wide mb-2 opacity-90">Total Skor Anda</p>
-            <p class="text-5xl font-bold mb-2">{{ $participant->total_score }}</p>
-            <p class="text-sm opacity-90">dari 40 poin maksimal</p>
         </div>
 
         <!-- Level Result -->
