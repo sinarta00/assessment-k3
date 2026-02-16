@@ -20,39 +20,13 @@
         <!-- Level Result -->
         <div class="bg-red-50 rounded-xl p-6 mb-8">
             <h3 class="text-xl font-bold text-[#4b0014] mb-3">
-                Level Kesiapan: {{ $participant->level_result }}
+                Level Kesiapan: Siap Memulai Pembelajaran K3
             </h3>
             <div class="text-[#4b0014] leading-relaxed">
-                @if($participant->total_score >= 36)
-                    <p class="mb-3">
-                        Luar biasa! Kamu memiliki pemahaman yang sangat baik tentang K3 dan siap untuk mendalami materi yang lebih advanced. 
-                    </p>
-                    <p>
-                        Kamu bisa langsung fokus pada sertifikasi profesional dan implementasi K3 di industri.
-                    </p>
-                @elseif($participant->total_score >= 28)
-                    <p class="mb-3">
-                        Berdasarkan hasil self-assessment, kamu berada pada Level <strong>Siap Memulai Pembelajaran K3</strong>. 
-                        Ini menunjukkan bahwa kamu memiliki minat dan kesiapan awal untuk mempelajari dasar-dasar K3 secara bertahap dan terarah.
-                    </p>
-                    <p>
-                        Dengan motivasi yang baik, kamu bisa mulai mempelajari konsep-konsep fundamental K3 dan mengembangkan kompetensi di bidang ini.
-                    </p>
-                @elseif($participant->total_score >= 20)
-                    <p class="mb-3">
-                        Kamu sudah memiliki dasar pemahaman tentang K3, namun perlu penguatan pada beberapa aspek fundamental.
-                    </p>
-                    <p>
-                        Kami merekomendasikan untuk memulai dengan materi dasar K3 dan secara bertahap meningkatkan pemahaman melalui pelatihan dan praktek.
-                    </p>
-                @else
-                    <p class="mb-3">
-                        Ini adalah tahap pengenalan awal dengan K3. Tidak perlu khawatir, semua orang memulai dari sini!
-                    </p>
-                    <p>
-                        Kami akan membantu kamu memahami pentingnya K3 dari dasar dan membangun fondasi yang kuat untuk pengembangan selanjutnya.
-                    </p>
-                @endif
+                Berdasarkan hasil self-assessment, kamu berada pada Level Siap
+                Memulai Pembelajaran K3.
+                Ini menunjukkan bahwa kamu memiliki minat dan kesiapan awal
+                untuk mempelajari dasar-dasar K3 secara bertahap dan terarah.
             </div>
         </div>
 
